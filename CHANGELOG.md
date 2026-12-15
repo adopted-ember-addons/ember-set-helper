@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2026-11-11)
 
 * ember-set-helper 4.0.0 (major)
